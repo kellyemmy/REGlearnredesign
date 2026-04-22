@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RegLearning</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-slate-900 text-white font-[Inter]">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full glass px-8 py-4 flex justify-between z-50">
+    <h1 class="text-xl font-bold text-yellow-400">RegLearning</h1>
+
+    <div class="space-x-4">
+        <button class="border border-yellow-400 px-4 py-2">Login</button>
+        <button class="bg-yellow-400 text-black px-4 py-2 font-bold">Get Started</button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="text-center pt-28 pb-10">
+    <h1 class="text-4xl font-bold text-yellow-400 mb-3">
+        Enterprise Learning, Simplified
+    </h1>
+    <p class="text-gray-300">Flexible pricing for teams of all sizes</p>
+</header>
+
+<!-- STEP CONTAINER -->
+<main class="max-w-5xl mx-auto px-4 pb-32">
+
+<!-- STEP 1 -->
+<section id="step1" class="glass p-8 rounded-xl">
+
+<h2 class="text-xl font-bold mb-6">Configure Your Plan</h2>
+
+<label>Users</label>
+<input id="slider" type="range" min="1" max="500" value="20" class="w-full mt-2">
+
+<p id="userDisplay" class="text-yellow-400 font-bold mt-2">20 Users</p>
+
+<!-- TOGGLE -->
+<div class="flex justify-between mt-6 items-center">
+<span>Monthly</span>
+<input type="checkbox" id="toggle">
+<span class="text-yellow-400">Yearly (20% off)</span>
+</div>
+
+<button id="nextBtn" class="mt-8 w-full bg-yellow-400 text-black py-3 font-bold">
+Continue
+</button>
+
+</section>
+
+<!-- STEP 2 -->
+<section id="step2" class="hidden mt-10">
+
+<button id="backBtn" class="mb-6 text-yellow-400">← Back</button>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<!-- TEAM -->
+<div id="teamCard" class="glass p-6 cursor-pointer">
+<h3 class="font-bold mb-2">Team</h3>
+<p id="teamPrice" class="text-2xl font-bold">$600</p>
+
+<ul class="text-sm mt-4 space-y-2">
+<li>✔ Courses</li>
+<li>✔ Certification</li>
+<li>✔ AI Learning</li>
+</ul>
+
+<button class="mt-4 w-full border border-yellow-400 py-2">Select</button>
+</div>
+
+<!-- ENTERPRISE -->
+<div id="enterpriseCard" class="glass p-6 relative cursor-pointer">
+
+<div class="absolute top-2 right-2 bg-yellow-400 text-black px-2 text-xs">
+Recommended
+</div>
+
+<h3 class="font-bold mb-2">Enterprise</h3>
+<p>Custom pricing</p>
+
+<ul class="text-sm mt-4 space-y-2">
+<li>✔ Analytics</li>
+<li>✔ Integrations</li>
+<li>✔ Support</li>
+</ul>
+
+<button class="mt-4 w-full bg-yellow-400 text-black py-2">Contact</button>
+
+</div>
+
+</div>
+
+<button id="compareBtn" class="text-yellow-400 underline mt-6">
+Compare Plans
+</button>
+
+</section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="hidden fixed inset-0 bg-black/70 flex justify-center items-center">
+
+<div class="glass p-6 w-full max-w-lg">
+<h2 class="font-bold mb-4">Comparison</h2>
+
+<table class="w-full text-sm">
+<tr><td>Courses</td><td>✔</td><td>✔</td></tr>
+<tr><td>Analytics</td><td>-</td><td>✔</td></tr>
+</table>
+
+<button id="closeModal" class="mt-4 bg-yellow-400 text-black px-4 py-2">
+Close
+</button>
+</div>
+
+</div>
+
+<!-- SUMMARY BAR -->
+<div id="summary" class="hidden fixed bottom-0 w-full glass p-4 flex justify-between">
+
+<p id="summaryText">20 Users - $600</p>
+
+<button id="checkout" class="bg-yellow-400 text-black px-6 py-2">
+Checkout
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
